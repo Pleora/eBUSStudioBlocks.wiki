@@ -44,13 +44,13 @@ While the above example illustrates printing the times to the live camera feed v
 
 <img width="391" alt="image" src="https://user-images.githubusercontent.com/36278576/224088711-e5bab9d3-4894-4207-91f6-fc162f788365.png">
 
-The Sleep block will put a blocking sleep into your plug-in project. You can either specify a fixed integer for the sleep duration in milliseconds, or tie it to a GenApi control for runtime adjustment. It can also be programmatically set with an integer variable. This will halt the image stream.
+The Sleep block will put a blocking sleep into your plug-in or plug-in project. You can either specify a fixed integer for the sleep duration in milliseconds, or tie it to a GenApi control (Plug-In Control Feature) for runtime adjustment. It can also be programmatically set with an integer variable. This will halt the image stream for the specified duration.
 
 ### Delayed Execution
 
 <img width="535" alt="image" src="https://user-images.githubusercontent.com/36278576/224089223-07ef1047-c2fd-4551-8ab1-3e3f375a3368.png">
 
-The Delayed Execution block will put a "non-blocking" sleep into your plug-in project. In addition, this block allows for blocks to execute asynchronously after the specified delay has elapsed. This will run in parallel to the image stream and not halt it, as the "Sleep" block does.
+The Delayed Execution block will put a "non-blocking" sleep into your plug-in or plug-in project. In addition, this block allows for blocks to execute asynchronously after the specified delay has elapsed. You can either specify a fixed integer for the sleep duration in milliseconds, or tie it to a GenApi control (Plug-In Control feature) for runtime adjustment. It can also be programmatically set with an integer variable. This will run in parallel to the image streaming/processing and not halt it, as the "Sleep" block does.
 
 ## Class Methods
 
