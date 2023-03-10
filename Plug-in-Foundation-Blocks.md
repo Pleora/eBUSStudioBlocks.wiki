@@ -46,9 +46,13 @@ Blocks used to create a plug-in controller interface for plug-in projects. On a 
 ***
 
 ### Plug-in Control Groups
-![](https://user-images.githubusercontent.com/36278576/167441471-144150e8-2c05-4bf6-9e74-c7bd68151962.png)
+![plugin_group](https://user-images.githubusercontent.com/36278576/224415629-2aa922f3-30f6-468a-a37b-317291815775.png)
 
-This block allows the programmer to separate the Plug-in Controls into specified groups. These groups will be seen in the Plug-in Controller when the Plug-in project is run. Note that currently, these do not create GenICam categories for plug-ins. An example is shown below:  
+This block allows the programmer to separate the Plug-in Controls into specified groups. These groups will be seen in the Plug-in Controller when the Plug-in project is run. Note that currently, these do not create GenICam categories for plug-ins. The options below change how the plugin group will render the control buttons on the Plug-In Controller.
+
+![Plugin_Group_modifiers](https://user-images.githubusercontent.com/36278576/224418554-39a4e9aa-a77b-4d33-85be-f5555ce7add3.png)
+
+An example is shown below:  
 ![](https://user-images.githubusercontent.com/36278576/167442246-815b7a2d-1010-4229-9fe6-4e2996c9daca.png)
 
 When this code is generated and the plug-in is run, it will appear like this in the Plug-in Controller:
