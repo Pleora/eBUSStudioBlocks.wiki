@@ -61,6 +61,13 @@ When this code is generated and the plug-in is run, it will appear like this in 
 
 ***
 
+### Plug-in Control Groups -- Dynamic
+![plugin_group_dynamic](https://user-images.githubusercontent.com/36278576/224418825-e4429d7c-bdb5-422b-b71e-98bde717bb6e.png)
+
+This block behaves similar to the previous block but instead this dynamic block will generate as many groups as specified in the "loop count" variable.
+
+***
+
 ### Create ROI
 ![](PICI-create-ROI.png)  
 This block creates four plug-in control nodes for x, y, width and height and stores them as class variables. Change the default 'window' to another name to customize these variables. A fifth dynamic variable is created which is a rectangle object that can be used for various drawing and cropping functions. Use the numeric fields to set an initial value. Applicable to both plug-ins and plug-in projects. 
