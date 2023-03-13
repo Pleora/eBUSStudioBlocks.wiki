@@ -3,7 +3,7 @@
 ***
 
 # Standard Programming
-Most of these standard programming blocks are documented in the [Blockly](https://github.com/google/blockly/wiki) wiki. The Pleora Plug-in Designer blocks are somewhat different because the program (plug-in) that is created is a Python class rather than a simple program. This means that in addition to regular locally scoped variables there are also class variables which can be accessed anywhere within the code. Methods are used rather than functions which means that they will always have access to the class variables which have been created.  
+Most of these standard programming blocks are documented in the [Blockly](https://github.com/google/blockly/wiki) wiki. The Pleora Plug-in Designer blocks are somewhat different because the program (plug-in or plug-in project) that is created is a Python class rather than a simple program. This means that in addition to regular locally scoped variables there are also class variables which can be accessed anywhere within the code. Methods are used rather than functions which means that they will always have access to the class variables which have been created.  
 
 ***
 ## Time Blocks
