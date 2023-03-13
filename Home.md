@@ -6,4 +6,5 @@
 * [Standard Programming](Standard-Programming)
 * [Basic Computer Vision](Basic-Computer-Vision)
 * [Advanced Computer Vision](Advanced-Computer-Vision)
+* [Machine Learning and AI](Machine-Learning-and-AI)
 * [Custom Script Blocks](Custom-Script-Blocks)
