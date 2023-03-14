@@ -143,6 +143,12 @@ Enum entries are only meant to go inside a feature block of type enum. They shou
 
 ***
 
+### Append to Enum
+![add_to_enum](https://user-images.githubusercontent.com/36278576/225081537-815137f4-9e21-44f8-979f-947824db0486.png)
+This block allows you to add entries to an "Enum" type Plug-in Feature. 
+
+***
+
 ### Plug-In Data Display
 This block allows for the display for various types of data, as well as enabling functionality to "UI Mutators" and "UI Bindings". These blocks are placed in the Plug-in Control block, similar to the Plug-In Control Feature blocks. Note that this functionality is only available for plug-in projects.
 
