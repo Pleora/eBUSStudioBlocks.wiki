@@ -11,6 +11,7 @@ These are blocks for the construction and use of trained AI Classification model
 
 ### AI Projects
 ![image](https://user-images.githubusercontent.com/36278576/225075016-3b61657d-fd17-48f6-aaf4-8dbcfc8378a5.png)
+
 This will fetch the AI Project names as string representation, normally you would use this to set which AI Project to use for a "Classifier" block. You can also use this block anywhere in the workspace and calling it will return the name of selected AI project as string. 
 
 ### Classifier
