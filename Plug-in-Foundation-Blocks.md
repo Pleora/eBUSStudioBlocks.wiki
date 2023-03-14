@@ -145,7 +145,7 @@ Enum entries are only meant to go inside a feature block of type enum. They shou
 
 ### Append to Enum
 ![add_to_enum](https://user-images.githubusercontent.com/36278576/225081537-815137f4-9e21-44f8-979f-947824db0486.png)
-This block allows you to add entries to an "Enum" type Plug-in Feature. 
+This block will allow you to add entries to an "Enum"-type Plug-in Control Feature. This block may be used anywhere in your Plug-in Project to programatically add entries to an Enum Feature. Please note that this action is temporary and the original values (as defined in the Plug-in Designer) for the Enum Feature will return if the Plug-in is reloaded.
 
 ***
 
