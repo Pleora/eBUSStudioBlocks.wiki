@@ -18,7 +18,7 @@ This will fetch the AI Project names as string representation. Normally you woul
 ![classifier_block_new](https://user-images.githubusercontent.com/36278576/224411516-c17fe75c-3757-4090-a522-31b5d10d6128.png)  
 This creates a classifier object which can be stored in a class variable. The dropdown will be populated with a list of the currently available models. An "AI Projects" block may also be used here.
 
-![image](https://user-images.githubusercontent.com/36278576/225076730-ba376bfb-8de5-4995-8f3c-38798de61e4d.png)
+![ai_classifier_score](https://user-images.githubusercontent.com/36278576/225642610-4c78aabc-a9e9-4480-8fc6-c160d5321b5c.png)
   
 To use the created Classifier, you can set “Classifier” block to “predict”. This block takes the variable defined as Classifier and the image on where to use the model. By default, “include score” is unchecked. This means that the block will only return the string value of the predicted class. If “include score” is checked, the block will return a tuple value of (<class>, <score>), so that you may determine how accurate the classification score is of the prediction. You can use the “List” block (under Standard Programming->List) to destruct/unpack the tuple. Below is an example using the List function to get this information:
 
