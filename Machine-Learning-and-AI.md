@@ -22,5 +22,4 @@ This creates a classifier object which can be stored in a class variable. The dr
   
 To use the created Classifier, you can set “Classifier” block to “predict”. This block takes the variable defined as Classifier and the image on where to use the model. By default, “include score” is unchecked. This means that the block will only return the string value of the predicted class. If “include score” is checked, the block will return a tuple value of (<class>, <score>), so that you may determine how accurate the classification score is of the prediction. You can use the “List” block (under Standard Programming->List) to destruct/unpack the tuple. Below is an example using the List function to get this information:
 
-![image](https://github.com/Pleora/eBUSStudioBlocks/assets/36278576/7beac5cf-be64-47a4-a9da-6e6ba0a91295)
-
+![image](https://github.com/Pleora/eBUSStudioBlocks/assets/36278576/c709c0df-d029-417f-a951-995f211e14e6)
