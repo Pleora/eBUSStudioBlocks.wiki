@@ -22,5 +22,5 @@ This creates a classifier object which can be stored in a class variable. The dr
   
 To use the created Classifier, you can set “Classifier” block to “predict”. This block takes the variable defined as Classifier and the image on where to use the model. By default, “include score” is unchecked. This means that the block will only return the string value of the predicted class. If “include score” is checked, the block will return a tuple value of (<class>, <score>), so that you may determine how accurate the classification score is of the prediction. You can use the “List” block (under Standard Programming->List) to destruct/unpack the tuple. Below is an example using the List function to get this information:
 
-![AI_Classifier_Score_example](https://user-images.githubusercontent.com/36278576/225634893-300f5ffe-253d-43c8-9b68-72e5b0d37a0d.png)
+![image](https://github.com/Pleora/eBUSStudioBlocks/assets/36278576/f359685c-58b3-487d-b042-eae922f3ee0c)
 
