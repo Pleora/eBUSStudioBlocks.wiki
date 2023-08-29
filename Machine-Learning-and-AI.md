@@ -1,7 +1,3 @@
-![](menu-ml-ai.png)
-
-***
-
 # Machine Learning and AI
 In the plugin design view, you'll find our Machine Learning and AI group in the left menu, close to the bottom. Expand it and you'll find two types of AI methods: AI classification and AI object detection.
 
