@@ -1,4 +1,3 @@
-# Machine Learning and AI
 In the plugin design view, you'll find our Machine Learning and AI group in the left menu, close to the bottom. Expand it and you'll find two types of AI methods: AI classification and AI object detection.
 
 ![Screenshot from 2023-08-23 14-45-50](https://github.com/Pleora/eBUSStudioBlocks/assets/30362457/2c49ae79-5f14-4deb-bace-65b95b33ec11)
