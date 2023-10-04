@@ -154,6 +154,8 @@ This block allows for the display for various types of data, as well as enabling
 
 ![plugin_data_display](https://user-images.githubusercontent.com/36278576/214352178-b4d4327c-297f-408e-9b1d-1ca05ac63853.png)
 
+<span style="color:red; font-weight:bold;">**Note:** If you intend to leave the display name field empty, replace it with an empty space ' ' to prevent the _DataVar from displaying</span>
+
 It requires a class member variable to hold the state, and these class member variables may NOT be shared with other Plug-In Data Display blocks.
 
 In the type dropdown, the following kinds of data display are available:
