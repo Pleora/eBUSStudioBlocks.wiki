@@ -171,7 +171,7 @@ In the type dropdown, the following kinds of data display are available:
 ![plugin_data_display_example](https://user-images.githubusercontent.com/36278576/214355284-4270ab62-3f96-4736-9e59-ab4b7ba24b1a.png)
 
 And when rendered in the plug-in controls, it looks like this:
-![plug-in_data_display_ctrls](https://user-images.githubusercontent.com/36278576/214712944-d063a385-dd9c-4001-aa53-d5c7ad2feea2.png)
+![image](https://github.com/Pleora/eBUSStudioBlocks/assets/37641675/e9513bca-0c46-4777-b270-438d4fd87ae2)
 
 ***
 
