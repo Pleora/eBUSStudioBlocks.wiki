@@ -12,7 +12,7 @@ This will fetch the AI classification project names as string representations. N
 
 ![Screenshot from 2023-08-23 14-51-45](https://github.com/Pleora/eBUSStudioBlocks/assets/30362457/f3cbfdba-94dc-4b43-8d2e-7237cfa07811)
 
-This creates a classifier object which can be stored in a class variable. The dropdown will be populated with a list of the currently available models. An "AI Classification Projects" block may also be used here.
+This creates a classifier object which can be stored in a class variable. The dropdown will be populated with a list of the currently available models. You can also set a local or class variable with a string of an AI Classification Project name or perhaps use the string directly. An "AI Classification Projects" block may also be used here.
 
 ![Screenshot from 2023-08-23 14-53-38](https://github.com/Pleora/eBUSStudioBlocks/assets/30362457/06b26d5f-09dc-43e7-aa1b-42967d645843)
 
@@ -31,7 +31,7 @@ This will fetch the AI object detection project names as string representations.
 
 ![Screenshot from 2023-08-23 15-04-03](https://github.com/Pleora/eBUSStudioBlocks/assets/30362457/1e862120-ca2b-4650-9386-f8bf814f5d60)
 
-This creates a classifier object which can be stored in a class variable. The dropdown will be populated with a list of the currently available models. An "AI Classification Projects" block may also be used here.
+This creates a detector object which can be stored in a class variable. The dropdown will be populated with a list of the currently available models. You can also set a local or class variable with a string of an AI Object Detection Project name or perhaps use the string directly.  An "AI Objection Detection Projects" block may also be used here.
 
 ![Screenshot from 2023-08-23 15-06-17](https://github.com/Pleora/eBUSStudioBlocks/assets/30362457/e3e61d8b-1366-4fbb-b247-87d267031451)
 
