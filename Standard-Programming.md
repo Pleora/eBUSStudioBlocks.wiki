@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/36278576/218165048-4a21a185-e02f-4243-8352-06b705a7c0b7.png)
+![image](https://github.com/Pleora/eBUSStudioBlocks/assets/94146087/c24c4937-5461-4c6f-a24b-a5166b3ec283)
 
 ***
 
@@ -106,3 +106,10 @@ Set the value of a variable. This block has a context menu which will create a c
 ![Class variable get](cVar-get.png)  
 Get the value of a variable. This block has a context menu which will create a corresponding 'Set' block.
 ![Class variable get context](cVar-get-context.png)  
+
+***
+
+### System Variable Get
+![image](https://github.com/Pleora/eBUSStudioBlocks/assets/94146087/a5d46d36-235e-4a66-93d7-2874709595f0)
+
+Gets the available system level information or values and be able to use them within the plug-in runtime.
